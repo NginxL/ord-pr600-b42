@@ -1071,9 +1071,11 @@ curl -s \
 &nbsp;
 &nbsp;
 
-Note: `<SAT_NUMBER>` only allows the actual number of a sat, not other sat
-notations like degree, percentile or decimal. We may expand to allow those in
-the future.
+Note: `<SAT_NUMBER>` only allows the actual number of a sat on the sat listing
+and pagination endpoints, not other sat notations like degree, percentile or
+decimal. The `/at/<INDEX>` and `/at/<INDEX>/content` endpoints also accept
+those other notations. We may expand the listing and pagination endpoints to
+accept them in the future.
 
 Responses from most of the above recursive endpoints are JSON. For backwards
 compatibility, some endpoints are supported which only return
